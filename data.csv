@@ -1,0 +1,11 @@
+Category,Usage,Cost_per_unit
+Electricity,420,8
+Transport,750,6
+Procurement,300,22
+IT_Infra,200,18
+Warehousing,180,12
+Manpower,160,25
+Maintenance,140,15
+Logistics,500,10
+Cloud_Services,220,20
+Security,120,14
